@@ -86,7 +86,7 @@ These are real jobs Contractor Foreman users asked about. Cotlet lets ChatGPT, C
 
 #### How do I connect Contractor Foreman to QuickBooks Online so invoices, bills and payments sync without double entry?
 
-Partly. Contractor Foreman syncs contacts, invoices, payments, bills, estimates and purchase orders with QuickBooks Online on its own, but change orders and daily logs do not sync. With Cotlet, your agent finds what is missing on either side and enters it. Nothing is entered until you say yes.
+Yes. Contractor Foreman syncs contacts, invoices, payments, bills, estimates and purchase orders with QuickBooks Online, but not change orders or daily logs. With Cotlet, an automation finds what is missing on either side every day in the cloud and enters it. Nothing is entered until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Compare this month's Contractor Foreman invoices, bills and payments with QuickBooks Online and list what is missing on either side. Enter nothing yet."
 
@@ -94,7 +94,7 @@ As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet and call i
 
 #### Does Contractor Foreman work with QuickBooks Desktop, Xero or Sage, and which accounting file should I pick?
 
-Partly. Contractor Foreman's own sync is with QuickBooks Online. With Cotlet, your agent can read your Contractor Foreman invoices and bills and enter them in Xero, Sage or another web accounting app signed in in the same Cloud Browser. QuickBooks Desktop is not a web app. Nothing is entered until you say yes.
+Partly. Contractor Foreman's own sync is with QuickBooks Online. With Cotlet, your agent reads your Contractor Foreman invoices and bills and enters them in Xero, Sage or another web accounting app signed in in the same Cloud Browser. QuickBooks Desktop is not a web app, so Cotlet cannot enter anything there. Nothing is entered until you say yes.
 
 Ask your agent: "Read this month's Contractor Foreman invoices and bills and enter each one in Xero with the same number, customer and amount. Show me the list first."
 
@@ -142,7 +142,7 @@ Ask your agent: "List the Contractor Foreman time cards and daily logs from yest
 
 #### How do I send Google Form or website leads into Contractor Foreman automatically?
 
-Partly. Contractor Foreman has a Zapier app with a Create Lead action and a lead form you can add to your website. With Cotlet, your agent reads a form response or lead email and adds it as a lead in Contractor Foreman. Nothing is created until you say yes.
+Yes. Contractor Foreman has a website lead form. With Cotlet, an automation reads new form responses or lead emails every 15 minutes in the cloud and adds each as a lead in Contractor Foreman. Nothing is created until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read today's new lead emails and add each person to Contractor Foreman as a lead with name, phone, address and the work they want."
 
@@ -150,7 +150,7 @@ As an API endpoint: Yes. Save the lead entry as an endpoint in Cotlet and call i
 
 #### How do I get Angi or HomeAdvisor leads into Contractor Foreman without typing them in?
 
-Partly. Contractor Foreman lists Angi Leads as a partner and has a help article on syncing leads from an Angi or HomeAdvisor account. With Cotlet, your agent reads the new leads in your signed-in Angi account and adds the ones missing in Contractor Foreman. Nothing is created until you say yes.
+Yes. Contractor Foreman lists Angi Leads as a partner. With Cotlet, an automation reads new leads in your signed-in Angi or HomeAdvisor account every 15 minutes in the cloud and adds the missing ones in Contractor Foreman. Nothing is created until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read my new Angi leads from the last 7 days and add each one missing in Contractor Foreman as a lead with phone, address and the job."
 
@@ -158,7 +158,7 @@ As an API endpoint: Yes. Save the lead read as an endpoint in Cotlet and call it
 
 #### How do I get my Contractor Foreman schedule onto Google or Outlook calendar and send invites to customers?
 
-Partly. Contractor Foreman syncs its calendar with Google or Outlook on its own. With Cotlet, your agent reads the schedule for a job and drafts an invite for each customer with the date, time and address. Nothing is sent until you say yes.
+Yes. Contractor Foreman syncs its calendar with Google or Outlook. With Cotlet, an automation reads each job's schedule every day in the cloud and sends each customer an invite with date, time and address from your signed-in Google or Outlook. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read next week's Contractor Foreman schedule for the Oak St job and draft a calendar invite for the customer for each visit."
 
@@ -168,7 +168,7 @@ As an API endpoint: Yes. Save the schedule read as an endpoint in Cotlet and cal
 
 #### Can AI build a Contractor Foreman estimate from a job description or plans, or is the built-in AI Estimator the only way?
 
-Partly. Contractor Foreman has its own AI Estimator that drafts an estimate from project details. With Cotlet, ChatGPT or Claude can also build the estimate from your job description and measurements, using the items in your Cost Items Database. Nothing is saved until you say yes.
+Yes. Contractor Foreman has its own AI Estimator that drafts an estimate from project details. With Cotlet, ChatGPT or Claude can also build the estimate from your job description and measurements, using the items in your Cost Items Database, and save it in Contractor Foreman. Nothing is saved until you say yes.
 
 Ask your agent: "Build a draft Contractor Foreman estimate for a 12 by 16 deck from these measurements, using items from my cost database. Do not send it."
 
@@ -182,7 +182,7 @@ Ask your agent: "Read this client email, draft a change order for the Oak St job
 
 #### Can AI compare three subcontractor quotes and set up the bid package in Contractor Foreman?
 
-Partly. Contractor Foreman's Bid Management builds a bid package from an estimate and shows bids side by side. With Cotlet, your agent reads the three quotes you give it, compares them line by line and sets up the bid package and request to bid. Nothing is sent until you say yes.
+Yes. Contractor Foreman's Bid Management builds a bid package from an estimate and shows bids side by side. With Cotlet, your agent reads the three quotes you give it, compares them line by line, sets up the bid package and sends the request to bid. Nothing is sent until you say yes.
 
 Ask your agent: "Compare these three subcontractor quotes line by line and set up a bid package for the Oak St job in Contractor Foreman. Send nothing."
 
@@ -222,13 +222,13 @@ As an API endpoint: Yes. Save the report run as an endpoint in Cotlet and call i
 
 #### How do I bulk import estimate items or cost codes from Excel into Contractor Foreman?
 
-Partly. Contractor Foreman can import a CSV of items into an estimate and cost codes from Excel on its own. With Cotlet, your agent cleans your sheet first, runs the import in the right screen and checks the result. Nothing is imported until you say yes.
+Yes. Contractor Foreman can import a CSV of items into an estimate and cost codes from Excel on its own. With Cotlet, your agent cleans your sheet first, runs the import in the right screen and checks the result. Nothing is imported until you say yes. After that it does the whole import on its own.
 
 Ask your agent: "Check this spreadsheet of cost codes for duplicates and blanks, then import it into Contractor Foreman. Show me what will be added first."
 
 #### How do I import my customer and contact list into Contractor Foreman?
 
-Partly. Contractor Foreman has an Importing Contacts feature on its own. With Cotlet, your agent tidies your list, skips people already in Contractor Foreman and adds the rest. Nothing is created until you say yes to the first batch.
+Yes. Contractor Foreman has an Importing Contacts feature on its own. With Cotlet, your agent tidies your list, skips people already in Contractor Foreman and adds the rest. Nothing is created until you say yes to the first batch. After that it adds the rest on its own.
 
 Ask your agent: "Take the customers in this spreadsheet and add each one to Contractor Foreman as a contact. Show me the first five first."
 
